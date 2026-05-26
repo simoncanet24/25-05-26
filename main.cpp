@@ -32,7 +32,7 @@ int main() {
     calc.setEstrategia(&dpc);
     cout << "Descuento por cantidad, cantidad actual 6: " << calc.calcular(100) << endl;
 
-    // FABRICA DESCUENTO
+    // FABRICA DESCUENTO //
 
 
     IEstrategiaDescuento* estrategia = FabricaDescuentos::crear("PORCENTAJE");
