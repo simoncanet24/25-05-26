@@ -1,6 +1,7 @@
 #pragma once
+#include "IEstrategiaDescuento.h"
 
-class DescuentoPorCantidad : public StrategiaDescuento {
+class DescuentoPorCantidad : public IEstrategiaDescuento {
 private:
     int cantidad;
 

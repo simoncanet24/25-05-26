@@ -8,8 +8,8 @@ add_executable(untitled4 main.cpp
         SinDescuento.h
         DescuentoFijo.h
         DescuentoPorcentaje.h
-        CalcularPrecio.cpp
         CalcularPrecio.h
         DescuentoPorCantidad.h
         NuevaStrategia.h
-        DescuentoClienteFrecuente.h)
+        DescuentoClienteFrecuente.h
+        FabricaDescuentos.h)
